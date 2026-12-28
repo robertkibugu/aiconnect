@@ -41,7 +41,7 @@ Look for HTTP 200 with `search_posts` and `get_post` under `result.tools` in the
 
 ## Build
 
-Each [GitHub Release](https://github.com/tensorpass/aiconnect/releases) after 0.1.27 carries the built `aiconnect.zip`, which `.github/workflows/publish.yml` packages, so a site owner needs no build.
+The [GitHub Release](https://github.com/tensorpass/aiconnect/releases) of the unreleased 0.1.28, and each later release, carries the built `aiconnect.zip`, which `.github/workflows/publish.yml` packages, so a site owner needs no build.
 
 The build needs Node.js 26 or later and npm, as in the set up section of `CONTRIBUTING.md`. From a fresh checkout, install the workspace first:
 
